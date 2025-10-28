@@ -1,5 +1,3 @@
-# Quick Nodes Guide for Brainlets
-
 ## What is Nodes?
 - Map is divided into different **territories** (see dynmap viewer)
 - Different territories have different resources:
