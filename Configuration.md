@@ -1,5 +1,3 @@
-# Configuration
-
 *This section is intended for admins, developers, and map designers.*
 
 This section describes
