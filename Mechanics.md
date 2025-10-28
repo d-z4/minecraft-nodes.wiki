@@ -1,5 +1,3 @@
-# Mechanics
-
 This is a summary of the Nodes world structure and game mechanics for players.
 See the subchapters under **Mechanics** for more details on those topics.
 
