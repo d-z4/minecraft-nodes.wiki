@@ -1,5 +1,5 @@
 ## [Nodes](.)
-- [**Commands**](./Commands)
+- [**Commands**](./nodes-chat-commands)
 - [**Guide for Brainlets**](Quick-Nodes-Guide-for-Brainlets)
 - [**Mechanics**](Mechanics)
   - [**Territories**](Territories)
