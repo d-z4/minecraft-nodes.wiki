@@ -1,5 +1,3 @@
-# Territories
-
 ## Overview:
 - Territories have unique resources (use **/nd territory** in a region to see)
 - Towns have **power** which are points they spend to claim territories
