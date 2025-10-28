@@ -1,6 +1,3 @@
-# Diplomacy and War
-
-
 ## War
 - The server admin can turn on **war** mode.
 - During war, towns can conquer or annex territories from other towns.
