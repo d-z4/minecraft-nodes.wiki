@@ -1,5 +1,3 @@
-# Resource Nodes
-
 Territory resources are defined by **resource nodes**. This allows
 unique resources in different regions of the world (to facilitate
 trade and economic differentiation). Territories have four main
