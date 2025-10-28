@@ -1,4 +1,3 @@
-# Installation
 This covers installing nodes onto Minecraft server.
 There is some manual file copying required, so this is more
 involved than just dragging in plugins.
