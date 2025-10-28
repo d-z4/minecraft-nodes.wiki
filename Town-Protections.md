@@ -1,5 +1,3 @@
-# Town Protections
-
 - Set town permissions (for building, chests, doors, etc...) using `/t permissions [type] [group] [allow/deny]`
 - There are no per-chunk, per-territory, or per-player permissions
 - Protect specific chests for trusted players only using `/t protect` and clicking chests
