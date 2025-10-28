@@ -1,6 +1,3 @@
-Nodes Chat Commands
-==============================
-
 ## Chat Settings
 These change your chat channel so that when you type in chat, only members of your town, nation, or allies will see the message.
 - **/globalchat (or /gc)**: Set chat to global (default, everyone sees).
